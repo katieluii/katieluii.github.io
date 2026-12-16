@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-10T22:36:05.356036Z",
+  "generated_at_utc": "2026-12-16T02:21:40.195310Z",
   "rows": [
     {
       "cik": "1364742",
@@ -2179,14 +2179,14 @@
     {
       "cik": "1773206",
       "fund_name": "Integral Health Asset Management, LLC",
-      "filing_date": "2026-11-16",
+      "filing_date": "2026-12-15",
       "period_of_report": "09-30-2026",
       "as_of_quarter": "2026Q3",
-      "form": "13F-HR",
-      "accession": "0001172661-26-005192",
-      "index_url": "https://www.sec.gov/Archives/edgar/data/1773206/000117266126005192/0001172661-26-005192-index.htm",
-      "primary_doc_url": "https://www.sec.gov/Archives/edgar/data/1773206/000117266126005192/primary_doc.xml",
-      "infotable_xml_url": "https://www.sec.gov/Archives/edgar/data/1773206/000117266126005192/infotable.xml",
+      "form": "13F-HR/A",
+      "accession": "0001172661-26-005491",
+      "index_url": "https://www.sec.gov/Archives/edgar/data/1773206/000117266126005491/0001172661-26-005491-index.htm",
+      "primary_doc_url": "https://www.sec.gov/Archives/edgar/data/1773206/000117266126005491/primary_doc.xml",
+      "infotable_xml_url": "https://www.sec.gov/Archives/edgar/data/1773206/000117266126005491/infotable.xml",
       "n_stocks": 96,
       "total_value": 1647277325.0,
       "top1_share": 0.0791245639,
